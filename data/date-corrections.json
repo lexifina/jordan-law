@@ -118,6 +118,13 @@
    "in_force": "2008-05-16",
    "supersedes": "9376a3c00e1de013a1be45922ba2594602ff0ff3",
    "basis": "the Bureau field in_force_from gave 2008-05-15, which is not publication 2008-04-16 + 30 days"
+  },
+  {
+   "act": "الأنظمة/2000/23-نظام-تشكيل-محكمة-شرعية-في-لواء-ماحص-والفحيص-صادر-بمقتضى-المادة-21-من-ق.md",
+   "wrong_in_force": "2000-09-16",
+   "in_force": "2000-09-15",
+   "supersedes": "77d04c5870e5cb835c6d25ede98dacce75b63d43",
+   "basis": "the Bureau field in_force_from gave 2000-09-16, which is not publication 2000-08-16 + 30 days"
   }
  ]
 }
