@@ -1,0 +1,11 @@
+{
+ "corrections": [
+  {
+   "act": "القوانين/1950/34-قانون-توحيد-قوانين-ضفتي-المملكة-الاردنية-الهاشمية.md",
+   "wrong_in_force": "1050-10-16",
+   "in_force": "1950-10-16",
+   "supersedes": "55f8896eabd81f76c9fd1f7b30e0e61a98bc4d82",
+   "basis": "the source page prints the gazette date as 1050-10-16, a misprint: the law is of 1950 and its enacting text cites the Council of Ministers decision of 1-10-1950; the day and month (16 October) are as printed, the year is 1950"
+  }
+ ]
+}
