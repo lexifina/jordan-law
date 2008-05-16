@@ -104,6 +104,13 @@
    "in_force": "2008-11-15",
    "supersedes": "d6c10d079276b5b362ac121e5cff32201c9a22d5",
    "basis": "the Bureau field in_force_from gave 2008-11-16, which is not publication 2008-10-16 + 30 days"
+  },
+  {
+   "act": "الأنظمة/2008/33-نظام-الغاء-نظام-تموين-السفن-بالمواد-الغذائية.md",
+   "wrong_in_force": "2008-05-15",
+   "in_force": "2008-05-16",
+   "supersedes": "f1f99d1cfbc520956389f90fc586aaa652b48dd7",
+   "basis": "the Bureau field in_force_from gave 2008-05-15, which is not publication 2008-04-16 + 30 days"
   }
  ]
 }
