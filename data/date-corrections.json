@@ -111,6 +111,13 @@
    "in_force": "2008-05-16",
    "supersedes": "f1f99d1cfbc520956389f90fc586aaa652b48dd7",
    "basis": "the Bureau field in_force_from gave 2008-05-15, which is not publication 2008-04-16 + 30 days"
+  },
+  {
+   "act": "الأنظمة/2008/32-نظام-الغاء-نظام-بدل-خدمات-وكلاء-السفن-في-ميناء-العقبة-صادر-بمقتضى-الما.md",
+   "wrong_in_force": "2008-05-15",
+   "in_force": "2008-05-16",
+   "supersedes": "9376a3c00e1de013a1be45922ba2594602ff0ff3",
+   "basis": "the Bureau field in_force_from gave 2008-05-15, which is not publication 2008-04-16 + 30 days"
   }
  ]
 }
