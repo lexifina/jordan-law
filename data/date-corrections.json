@@ -97,6 +97,13 @@
    "in_force": "2023-01-14",
    "supersedes": "1cb30a07c98197f5631eb601b4c31c2a38d88a70",
    "basis": "the Bureau field in_force_from gave 2023-01-15, which is not publication 2022-10-16 + 90 days"
+  },
+  {
+   "act": "الأنظمة/2008/96-نظام-مراكز-ومؤسسات-الاشخاص-المعوقين.md",
+   "wrong_in_force": "2008-11-16",
+   "in_force": "2008-11-15",
+   "supersedes": "d6c10d079276b5b362ac121e5cff32201c9a22d5",
+   "basis": "the Bureau field in_force_from gave 2008-11-16, which is not publication 2008-10-16 + 30 days"
   }
  ]
 }
