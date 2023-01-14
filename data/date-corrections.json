@@ -90,6 +90,13 @@
    "in_force": "2023-08-14",
    "supersedes": "1913d7ccfeceaa54fe2bbf7618c09e6569b16189",
    "basis": "the Bureau field in_force_from gave 2023-08-15, which is not publication 2023-06-15 + 60 days"
+  },
+  {
+   "act": "القوانين/2022/21-قانون-البيئة-الاستثمارية.md",
+   "wrong_in_force": "2023-01-15",
+   "in_force": "2023-01-14",
+   "supersedes": "1cb30a07c98197f5631eb601b4c31c2a38d88a70",
+   "basis": "the Bureau field in_force_from gave 2023-01-15, which is not publication 2022-10-16 + 90 days"
   }
  ]
 }
