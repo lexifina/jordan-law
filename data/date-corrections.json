@@ -83,6 +83,13 @@
    "in_force": "2024-04-23",
    "supersedes": "dc9014d299d03e0a64c21aec4b4379aefe87f20d",
    "basis": "the Bureau field in_force_from gave 2024-04-24, which is not publication 2024-03-24 + 30 days"
+  },
+  {
+   "act": "الأنظمة/2023/32-نظام-العناية-الطبية-الوقائية-والعلاجية-للعمال-في-المؤسسات.md",
+   "wrong_in_force": "2023-08-15",
+   "in_force": "2023-08-14",
+   "supersedes": "1913d7ccfeceaa54fe2bbf7618c09e6569b16189",
+   "basis": "the Bureau field in_force_from gave 2023-08-15, which is not publication 2023-06-15 + 60 days"
   }
  ]
 }
