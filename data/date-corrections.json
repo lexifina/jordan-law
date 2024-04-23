@@ -76,6 +76,13 @@
    "in_force": "2024-07-02",
    "supersedes": "dba54dd86fef984c787662a61dc4d075a2cb0580",
    "basis": "the Bureau field in_force_from gave 2024-07-01, which is not publication 2024-06-02 + 30 days"
+  },
+  {
+   "act": "القوانين/2024/4-قانون-التنمية-الاجتماعية.md",
+   "wrong_in_force": "2024-04-24",
+   "in_force": "2024-04-23",
+   "supersedes": "dc9014d299d03e0a64c21aec4b4379aefe87f20d",
+   "basis": "the Bureau field in_force_from gave 2024-04-24, which is not publication 2024-03-24 + 30 days"
   }
  ]
 }
