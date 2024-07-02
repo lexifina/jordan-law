@@ -69,6 +69,13 @@
    "in_force": "2024-07-06",
    "supersedes": "7543d41272101ec46e0444c0dac0fd8094f265a3",
    "basis": "the Bureau field in_force_from gave 2024-07-05, which is not publication 2024-06-06 + 30 days"
+  },
+  {
+   "act": "التعليمات/2024/تعليمات-تنظيم-وضبط-المطالبات-المالية-للأطباء-لسنة-2024-553.md",
+   "wrong_in_force": "2024-07-01",
+   "in_force": "2024-07-02",
+   "supersedes": "dba54dd86fef984c787662a61dc4d075a2cb0580",
+   "basis": "the Bureau field in_force_from gave 2024-07-01, which is not publication 2024-06-02 + 30 days"
   }
  ]
 }
