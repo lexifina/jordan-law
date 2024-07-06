@@ -62,6 +62,13 @@
    "in_force": "2025-06-14",
    "supersedes": "46f1ead49c755c7c55a2893cc6a5262015940e9a",
    "basis": "the Bureau field in_force_from gave 2025-06-13, which is not publication 2025-05-15 + 30 days"
+  },
+  {
+   "act": "الأنظمة/2024/31-نظام-الزراعة-العضوية.md",
+   "wrong_in_force": "2024-07-05",
+   "in_force": "2024-07-06",
+   "supersedes": "7543d41272101ec46e0444c0dac0fd8094f265a3",
+   "basis": "the Bureau field in_force_from gave 2024-07-05, which is not publication 2024-06-06 + 30 days"
   }
  ]
 }
