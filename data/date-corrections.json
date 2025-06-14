@@ -55,6 +55,13 @@
    "in_force": "2025-06-15",
    "supersedes": "538a5b4ae4b8c1b29c7730e6ef9f812b7a0d4442",
    "basis": "the Bureau field in_force_from gave 2025-06-13, which is not publication 2025-05-15 + 30 days + 1"
+  },
+  {
+   "act": "القوانين/2025/11-قانون-اللجنة-الوطنية-الأردنية-لشؤون-المرأة.md",
+   "wrong_in_force": "2025-06-13",
+   "in_force": "2025-06-14",
+   "supersedes": "46f1ead49c755c7c55a2893cc6a5262015940e9a",
+   "basis": "the Bureau field in_force_from gave 2025-06-13, which is not publication 2025-05-15 + 30 days"
   }
  ]
 }
