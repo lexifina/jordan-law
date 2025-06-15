@@ -48,6 +48,13 @@
    "in_force": "2025-08-30",
    "supersedes": "e28fd058672664d8d683d8688936b6871bbea29f",
    "basis": "the Bureau field in_force_from gave 2025-08-29, which is not publication 2025-07-31 + 30 days"
+  },
+  {
+   "act": "القوانين/2025/8-قانون-الإحصاءات-العامة.md",
+   "wrong_in_force": "2025-06-13",
+   "in_force": "2025-06-15",
+   "supersedes": "538a5b4ae4b8c1b29c7730e6ef9f812b7a0d4442",
+   "basis": "the Bureau field in_force_from gave 2025-06-13, which is not publication 2025-05-15 + 30 days + 1"
   }
  ]
 }
