@@ -41,6 +41,13 @@
    "in_force": "2026-01-15",
    "supersedes": "4f72de8f271aa41c2a32ea2ca2a0b46dd95cefc8",
    "basis": "the Bureau field in_force_from gave 2026-01-14, which is not publication 2025-12-16 + 30 days"
+  },
+  {
+   "act": "الأنظمة/2025/48-نظام-اللجان-الطبية.md",
+   "wrong_in_force": "2025-08-29",
+   "in_force": "2025-08-30",
+   "supersedes": "e28fd058672664d8d683d8688936b6871bbea29f",
+   "basis": "the Bureau field in_force_from gave 2025-08-29, which is not publication 2025-07-31 + 30 days"
   }
  ]
 }
