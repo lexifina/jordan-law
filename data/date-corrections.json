@@ -13,6 +13,13 @@
    "in_force": "2026-10-07",
    "supersedes": "a496e34da7dcaa0300d867745efa4b201854f7bc",
    "basis": "the Bureau field in_force_from gave 2026-10-06, which is not publication 2026-07-09 + 90 days"
+  },
+  {
+   "act": "التعليمات/2026/تعليمات-منح-شهادة-حلال-للأغذية-780.md",
+   "wrong_in_force": "2026-08-28",
+   "in_force": "2026-08-29",
+   "supersedes": "67d78e68b9e29020484c447e71a507ac00b2af7c",
+   "basis": "the Bureau field in_force_from gave 2026-08-28, which is not publication 2026-07-30 + 30 days"
   }
  ]
 }
