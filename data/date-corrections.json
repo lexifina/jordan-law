@@ -27,6 +27,13 @@
    "in_force": "2026-08-29",
    "supersedes": "39e72eab2c9c61af3534d46783d0bd69e4f9124a",
    "basis": "the Bureau field in_force_from gave 2026-08-28, which is not publication 2026-07-30 + 30 days"
+  },
+  {
+   "act": "التعليمات/2026/تعليمات-منح-شهادات-أنظمة-الإدارة-778.md",
+   "wrong_in_force": "2026-08-28",
+   "in_force": "2026-08-29",
+   "supersedes": "cebc7dd494136dc1070182499093007718d7819b",
+   "basis": "the Bureau field in_force_from gave 2026-08-28, which is not publication 2026-07-30 + 30 days"
   }
  ]
 }
