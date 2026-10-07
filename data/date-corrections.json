@@ -6,6 +6,13 @@
    "in_force": "1950-10-16",
    "supersedes": "55f8896eabd81f76c9fd1f7b30e0e61a98bc4d82",
    "basis": "the source page prints the gazette date as 1050-10-16, a misprint: the law is of 1950 and its enacting text cites the Council of Ministers decision of 1-10-1950; the day and month (16 October) are as printed, the year is 1950"
+  },
+  {
+   "act": "التعليمات/2026/تعليمات-اعتماد-المترجمين-لدى-الكاتب-العدل-775.md",
+   "wrong_in_force": "2026-10-06",
+   "in_force": "2026-10-07",
+   "supersedes": "a496e34da7dcaa0300d867745efa4b201854f7bc",
+   "basis": "the Bureau field in_force_from gave 2026-10-06, which is not publication 2026-07-09 + 90 days"
   }
  ]
 }
