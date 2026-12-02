@@ -1,0 +1,17 @@
+{
+ "corpus": "jo/national/acts",
+ "path": "jordan/national/acts",
+ "acts": 1,
+ "future_branch": "future",
+ "publisher": "Ministry of Foreign Affairs of Jordan (mfa.gov.jo)",
+ "name": "Jordan",
+ "code": "JO",
+ "language": "ar",
+ "coverage": "1 acts, 1 dated versions from 2022-01-31 to 2022-01-31; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2022-01-31",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Ministry of Foreign Affairs of Jordan (mfa.gov.jo).",
+ "in_force_trailer": "In-force"
+}
