@@ -7,5 +7,14 @@ Changes made by Lexifina: the text was converted to one Markdown file per articl
 page numbers and layout control characters were removed; line breaks within a clause were joined. The wording of the
 law was not changed. The Government of Jordan does not endorse this repository.
 
+Court decisions (الأحكام/): judgments and interpretation decisions of the Constitutional Court of Jordan are
+official texts taken from the Court's site (www.cco.gov.jo, the decision pages it publishes, the same
+text the Official Gazette prints), retrieved from December 2026; court judgments are official texts
+outside copyright protection (Copyright Protection Law No. 22 of 1992, Article 7). Court of Cassation
+decisions are the legal principles quoted by lawpedia.jo, a free public secondary copy, each with the
+citation it gives; they are marked on every commit as a secondary copy pending verification against
+the official text. Spacing is normalised; the wording is unchanged. Personal-status, juvenile,
+sexual-offence and honour-crime decisions are not published. Neither court endorses this repository.
+
 Lexifina's own contributions (the arrangement of the history, the commit messages and the tools) are dedicated to the
 public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/

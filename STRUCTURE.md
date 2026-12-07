@@ -29,7 +29,8 @@ No folder holds more than 1,000 entries.
 - `الأحكام/` holds Jordanian court decisions, one file per decision, committed at 12:00 Amman time on the
   decision day the citation gives (`رقم 78/2018 فصل 25/1/2018`). Decisions cited without a full day are
   left out.
-- Until an official source is reachable they are read from free public secondary copies (first:
+- Constitutional Court judgments (`حكم-<n>-<year>.md`) and interpretation decisions (`تفسير-<n>-<year>.md`) are the full official text from cco.gov.jo, dated by the day the decision states.
+- Court of Cassation decisions: until an official source is reachable they are read from free public secondary copies (first:
   lawpedia.jo, which quotes the principles of each decision), marked on every commit (`Source-copy:`,
   `Source-copy-status: secondary copy; verification against the official text pending`).
 - Personal-status, juvenile, sexual-offence and honour-crime decisions are not published here.
